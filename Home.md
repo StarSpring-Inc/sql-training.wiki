@@ -4,8 +4,8 @@ Welcome to the StarSpring SQL training GitHub wiki page.
 
 ## Getting started
 
-1. [Download MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
-1. Connect MySQL Workbench to the test database
+1. [Download MySQL Workbench](https://dev.mysql.com/downloads/workbench/).
+1. [Connect MySQL Workbench to the test database](https://github.com/StarSpring-Inc/sql-training/wiki/Connecting-MySQL-Workbench-to-the-test-database).
 
 ## Curriculum
 
