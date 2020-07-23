@@ -71,7 +71,7 @@ This will be a recurring theme later in the training: `count()` is one of severa
 
 ### Note
 
-For the rest of the training, it's assumed that you're familiar with the workbench console and results pane. There won't be too many screenshots of those parts of the app after this page. If you get confused, or thrown off, or something terrible happens to your Workbench window and it's left an unrecognizable husk of its former self, ask someone else for help!
+For the rest of the training, it's assumed that you're familiar with the workbench console and results pane. There won't be too many screenshots of those parts of the app after this page. If you get confused, or thrown off, or something terrible happens to your Workbench window and all that remains is an unrecognizable husk of its former self, ask someone else for help!
 
 ## Questions
 
