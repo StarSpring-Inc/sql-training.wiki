@@ -16,11 +16,11 @@ show tables;
 
 and press Ctrl+Enter to execute.
 
-[[image]]
+[[images/curriculum/2/show tables.png]]
 
 You should see a results pane open which shows several entries.
 
-[[image]]
+[[images/curriculum/2/show tables result.png]]
 
 Production databases will usually contain more tables than this test example.
 
@@ -34,7 +34,7 @@ describe activity;
 
 You should see the following results:
 
-[[image]]
+[[images/curriculum/2/describe activity result.png]]
 
 Let's break down what the data in each row means. Note that what we're looking at here is not one of the tables in a database - just MySQL's default way of showing us how the table is structured.
 
@@ -58,6 +58,8 @@ select * from activity;
 Here, you are telling the database to show you all of the data in the table. MySQL Workbench will by default only load the first 1,000 rows, so there's no worry about doing this in this environment. In the next section, we'll cover how to do that upper-limiting yourself, in case you're not working at the MySQL Workbench.
 
 The data you see should look like this:
+
+[[images/curriculum/2/select from activity result.png]]
 
 ## How do I know how big the table is?
 
