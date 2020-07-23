@@ -34,8 +34,9 @@ Welcome to the StarSpring SQL training GitHub wiki page.
 1. Best practices
     1. What does good SQL look like?
     1. How do I write notes in my SQL code?
-1. Appendix
+1. Further reading
     1. What is a non-relational database / NoSQL?
+    1. **For nerds:** How do I do all of this stuff in code?
 
 ## Appendix
 
