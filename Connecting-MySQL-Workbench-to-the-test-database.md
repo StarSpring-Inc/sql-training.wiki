@@ -4,6 +4,7 @@
 
 1. Open MySQL Workbench.
 1. Navigate to Database > Manage Connections... or click the wrench icon on the main page next to MySQL Connections.
+[[images/getting-started/manage server connections.png]]
 1. Click "New" in the bottom-left corner.
 1. For "Connection Name", enter something that will help you remember what this database is, like "StarSpring UMTS test data".
 1. Enter the connection parameters in the "Parameters" tab.
@@ -12,6 +13,7 @@
     1. For "Username", enter "viewonly".
     1. For "Password", click "Store in Vault ...". This will open a window which will prompt you for the password. In that window, copy/paste `ywfjpowknqm2gpv2`.
     1. For "Default Schema", enter "defaultdb".
-1. Click "Test Connection". You should see a message indicating that the connection attempt was successful.
+1. Click "Test Connection". You should see a message indicating that the connection attempt was successful.  
+[[images/getting-started/connection successful.png]]
 1. Click "Close" to close the Manage Connections window.
 1. You should now see a tile under "MySQL Connections" with the name you gave the connection. Click on it to open the workbench.
