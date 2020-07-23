@@ -1,5 +1,3 @@
-# Connecting MySQL Workbench to the test database
-
 ## Instructions
 
 1. Open MySQL Workbench.
