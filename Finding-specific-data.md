@@ -57,6 +57,18 @@ select count(day) from calendar_date where schedule_type = 'ST0' and schedule_sc
 
 Yep, that's it.
 
+```sql
+select count(day) from calendar_date where schedule_type = 'ST0' and schedule_scenario <> 8;
+```
+
+```sql
+select count(day) from calendar_date where schedule_type = 'ST0' and schedule_scenario in (8, 27);
+```
+
+```sql
+select count(day) from calendar_date where schedule_type = 'ST0' and schedule_scenario not in (8, 27);
+```
+
 ## How do I sort and limit those records?
 
 
