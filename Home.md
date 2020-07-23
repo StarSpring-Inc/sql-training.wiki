@@ -14,10 +14,11 @@ Welcome to the StarSpring SQL training GitHub wiki page.
     1. What is SQL?
     1. What is a DBMS? How do they differ?
     1. What are data types?
-1. Getting an overview of the data
+1. [Getting an overview of the data](https://github.com/StarSpring-Inc/sql-training/wiki/Getting-an-overview-of-the-data)
     1. How do I see what tables are in a database?
     1. How do I see how each table is structured?
     1. How do I see some examples of data in the table?
+    1. How do I know how big the table is?
 1. Finding specific data
     1. How do I find specific records in a table?
     1. How do I sort and limit those records?
