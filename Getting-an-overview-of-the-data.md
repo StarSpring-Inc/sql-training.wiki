@@ -1,5 +1,3 @@
-# Getting an overview of the data
-
 The first thing you might want to do when presented with an unknown database is to answer questions like:
 
 + What is the data about?
