@@ -16,5 +16,6 @@
 1. Click "Test Connection". You should see a message indicating that the connection attempt was successful.  
 [[images/getting-started/connection successful.png]]
 1. Click "Close" to close the Manage Connections window.
-1. You should now see a tile under "MySQL Connections" with the name you gave the connection. Click on it to open the workbench. 
+1. You should now see a tile under "MySQL Connections" with the name you gave the connection. Click on it to open the workbench.
+
 [[images/getting-started/workbench tile.png]]
