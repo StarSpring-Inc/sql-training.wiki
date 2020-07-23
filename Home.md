@@ -2,10 +2,6 @@
 
 Welcome to the StarSpring SQL training GitHub wiki page.
 
-## General information
-
-+ [Test database schema](https://github.com/StarSpring-Inc/sql-training/wiki/Schema)
-
 ## Getting started
 
 1. [Download MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
@@ -40,3 +36,7 @@ Welcome to the StarSpring SQL training GitHub wiki page.
     1. How do I write notes in my SQL code?
 1. Appendix
     1. What is a non-relational database / NoSQL?
+
+## Appendix
+
++ [Test database schema](https://github.com/StarSpring-Inc/sql-training/wiki/Schema)
