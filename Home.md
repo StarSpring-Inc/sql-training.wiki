@@ -9,7 +9,7 @@ Welcome to the StarSpring SQL training GitHub wiki page.
 
 ## Curriculum
 
-1. Background
+1. [Background](https://github.com/StarSpring-Inc/sql-training/wiki/Background)
     1. What is a database? How is it different from other forms of data?
     1. What is a relational database? How are relational databases structured?
     1. What is SQL?
