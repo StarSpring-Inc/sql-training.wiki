@@ -5,22 +5,22 @@ Welcome to the StarSpring SQL training GitHub wiki page.
 ## Getting started
 
 1. [Download MySQL Workbench](https://dev.mysql.com/downloads/workbench/).
-1. [Connect MySQL Workbench to the test database](../Connecting-MySQL-Workbench-to-the-test-database).
+1. [Connect MySQL Workbench to the test database](Connecting-MySQL-Workbench-to-the-test-database).
 
 ## Curriculum
 
-1. [Background](../Background)
+1. [Background](Background)
     1. What is a database? How is it different from other forms of data?
     1. What is a relational database? How are relational databases structured?
     1. What is SQL?
     1. What is a DBMS? How do they differ?
     1. What are data types?
-1. [Getting an overview of the data](../Getting-an-overview-of-the-data)
+1. [Getting an overview of the data](Getting-an-overview-of-the-data)
     1. How do I see what tables are in a database?
     1. How do I see how each table is structured?
     1. How do I see some examples of data in the table?
     1. How do I know how big the table is?
-1. [Finding specific data](../Finding-specific-data)
+1. [Finding specific data](Finding-specific-data)
     1. How do I find specific records in a table?
     1. How do I sort and limit those records?
     1. How are tables related to each other?
