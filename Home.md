@@ -10,7 +10,8 @@ Welcome to the StarSpring SQL training GitHub wiki page.
 ## Curriculum
 
 1. Background
-    1. What is a database? How are relational databases structured?
+    1. What is a database? 
+    1. How are relational databases structured?
     1. What is SQL?
     1. What is a DBMS? How do they differ?
     1. What are data types?
