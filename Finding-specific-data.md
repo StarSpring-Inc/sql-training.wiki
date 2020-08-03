@@ -71,7 +71,18 @@ select count(day) from calendar_date where schedule_type = 'ST0' and schedule_sc
 
 ## How do I sort and limit those records?
 
+```sql
+select schedule_type, schedule_scenario from calendar_date 
+where day >= str_to_date('2020-01-01', '%Y-%m-%d') 
+  and day <str_to_date('2020-02-01', '%Y-%m-%d');
+```
 
+```sql
+select schedule_type, schedule_scenario from calendar_date 
+where day >= str_to_date('2020-01-01', '%Y-%m-%d') 
+  and day <str_to_date('2020-02-01', '%Y-%m-%d')
+  order by schedule_type, schedule_scenario;
+```
 
 ## How are tables related to each other?
 
