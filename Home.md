@@ -28,16 +28,16 @@ Welcome to the StarSpring SQL training GitHub wiki page.
     1. How do I aggregate data?
     1. Case statements
     1. Session variables
-1. Temporary tables
+1. [Temporary tables](Temporary-tables)
     1. What is a temporary table? What makes it different from the other tables?
     1. How do I put data into a temporary table?
     1. How do I build on temporary tables to join more data together?
-1. Getting data out of a database
+1. [Getting data out of a database](Getting-data-out-of-a-database)
     1. How do I export data from a database?
-1. Best practices
+1. [Best practices](Best-practices)
     1. What does good SQL look like?
     1. How do I write notes in my SQL code?
-1. Further reading
+1. [Further reading](Further-reading)
     1. What is a non-relational database / NoSQL?
     1. **For nerds:** How do I do all of this stuff in code?
 
