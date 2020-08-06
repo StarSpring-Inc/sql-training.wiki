@@ -73,33 +73,82 @@ select count(day) from calendar_date where schedule_type = 'ST0' and schedule_sc
 
 ```sql
 select schedule_type, schedule_scenario from calendar_date 
-where day >= str_to_date('2020-01-01', '%Y-%m-%d') 
-  and day <str_to_date('2020-02-01', '%Y-%m-%d');
+where day between str_to_date('2020-01-01', '%Y-%m-%d') 
+  and str_to_date('2020-02-01', '%Y-%m-%d');
 ```
 
 ```sql
 select schedule_type, schedule_scenario from calendar_date 
-where day >= str_to_date('2020-01-01', '%Y-%m-%d') 
-  and day <str_to_date('2020-02-01', '%Y-%m-%d')
+where day between str_to_date('2020-01-01', '%Y-%m-%d') 
+  and str_to_date('2020-02-01', '%Y-%m-%d')
   order by schedule_type, schedule_scenario;
 ```
 
 ## How are tables related to each other?
 
+```sql
+describe block;
+```
+Note the `service_type_id` column.
 
+```sql
+describe shift;
+```
+Note the `block_hastus_id` column.
+
+```sql
+describe activity;
+describe trip;
+```
+Note how both tables have a `shift_hastus_id` column.
+
+What if the names of all activites whose shifts start at `UMTS`?
 
 ## How do I find data in one table based on data in related tables?
 
-
+```sql
+select distinct activity.name from activity
+inner join shift on activity.shift_hastus_id = shift.hastus_id
+where shift.start_location = 'UMTS'
+order by activity.name;
+```
 
 ## How do I aggregate data?
 
+```sql
+select * from trip_stop
+where trip_hastus_id = 3042264
+order by sequence_number;
+```
 
+```sql
+select sum(distance) from trip_stop
+where trip_hastus_id = 3042264
+order by sequence_number;
+```
+
+```sql
+select trip.description, sum(trip_stop.distance) as total_trip_distance from trip
+inner join trip_stop on trip_stop.trip_hastus_id = trip.hastus_id
+group by trip.description
+order by total_trip_distance desc;
+```
 
 ## Case statements
 
-
+```sql
+select name, start_time, end_time,
+case
+  when start_location = 'UMTS' and end_location = 'UMTS' then 'Garage start/end'
+  when start_location = 'UMTS' then 'Garage start'
+  when end_location = 'UMTS' then 'Garage end'
+  else 'None'
+end as shift_garage_disposition
+from shift;
+```
 
 ## Session variables
 
-
+```sql
+/* Stephen - can you recommend a good use for session variables? */
+```
