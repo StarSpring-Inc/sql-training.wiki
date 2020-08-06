@@ -4,6 +4,26 @@
 
 ## How do I put data into a temporary table?
 
+```sql
+create temporary table route30trips(
+  hastus_id INT PRIMARY KEY,
+  block_hastus_id INT,
+  description VARCHAR(100)
+);
+```
 
+```sql
+insert into route30trips(hastus_id, block_hastus_id, description)
+select hastus_id, block_hastus_id, description from trip
+where route_name = '30';
+```
+
+```sql
+select * from route30trips;
+```
 
 ## How do I build on temporary tables to join more data together?
+
+```sql
+/* Could someone suggest an example? */
+```
