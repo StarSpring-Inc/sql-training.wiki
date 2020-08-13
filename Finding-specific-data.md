@@ -150,5 +150,9 @@ from shift;
 ## Session variables
 
 ```sql
-/* Stephen - can you recommend a good use for session variables? */
+set @startDate = '2020-01-01', @endDate = '2020-02-01';
+select schedule_type, schedule_scenario from calendar_date 
+where day between str_to_date(@startDate, '%Y-%m-%d') 
+  and str_to_date(@endDate, '%Y-%m-%d')
+  order by schedule_type, schedule_scenario;
 ```
