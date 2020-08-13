@@ -25,5 +25,6 @@ select * from route30trips;
 ## How do I build on temporary tables to join more data together?
 
 ```sql
-/* Could someone suggest an example? */
+select route30trips.description, block.name from route30trips
+inner join block on route30trips.block_hastus_id = block.hastus_id;
 ```
