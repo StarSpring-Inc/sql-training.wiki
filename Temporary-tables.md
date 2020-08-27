@@ -16,9 +16,9 @@ create temporary table route30trips(
 insert into route30trips(hastus_id, block_hastus_id, description)
 select hastus_id, block_hastus_id, description from trip
 where route_name = '30';
+```
 
 TODO formalize In larger scale data transformation tools, ETL tools are what professionals will use rather than temporary tables.
-```
 
 ```sql
 select * from route30trips;
