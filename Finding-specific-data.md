@@ -149,6 +149,8 @@ order by total_trip_distance desc;
 
 TODO add a footnote explaining why this is an incorrect analysis, and a bonus question for how to do it properly with calendar dates
 
+TODO explain why `select *` would lead to ambiguity in this case
+
 ## Case statements
 
 ```sql
