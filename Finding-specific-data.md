@@ -181,3 +181,5 @@ where day between str_to_date(@startDate, '%Y-%m-%d')
 ```
 
 **TODO** explain how to distinct by multiple columns and why distinct by only one of them actually works.
+
+TODO cover substring queries
