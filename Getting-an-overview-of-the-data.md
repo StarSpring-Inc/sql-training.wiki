@@ -55,6 +55,8 @@ Execute the statement
 select * from activity;
 ```
 
+**IMPORTANT**: Note that in a non-GUI environment, i.e. at the command line, you should limit the number of results. MySQL Workbench and other GUI tools automatically do this for you, but without a limitation in a less advanced environment, you may be attempting to load and show millions of results. We'll cover how to do this shortly.
+
 Here, you are telling the database to show you all of the data in the table. MySQL Workbench will by default only load the first 1,000 rows, so there's no worry about doing this in this environment. In the next section, we'll cover how to do that upper-limiting yourself, in case you're not working at the MySQL Workbench.
 
 The data you see should look like this:
