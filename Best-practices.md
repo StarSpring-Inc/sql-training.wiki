@@ -19,3 +19,7 @@ where description like '%North%';
  * + Amherst, North Town
  * And these would all match.
  */
+
+## Common queries
+
+TODO formalize You can save SQL queries that you use regularly on our computer, and tweak and reuse them as needed.
