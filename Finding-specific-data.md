@@ -177,3 +177,5 @@ where day between str_to_date(@startDate, '%Y-%m-%d')
   and str_to_date(@endDate, '%Y-%m-%d')
   order by schedule_type, schedule_scenario;
 ```
+
+**TODO** explain how to distinct by multiple columns and why distinct by only one of them actually works.
