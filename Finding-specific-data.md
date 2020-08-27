@@ -20,6 +20,8 @@ id | booking_name | name | schedule_type | schedule_scenario
 select * from calendar_date where schedule_type = 'ST0';
 ```
 
+Note that because `schedule_type` is a varchar column, we need to wrap its values in single quotes, so that the DBMS doesn't try to interpret `ST0` as the name of a column or other keyword.
+
 That didn't narrow it down very much.
 
 ```sql
@@ -116,6 +118,10 @@ order by activity.name;
 ```
 Note that primary and foreign keys place constraints on the database. Primary keys must be unique in the table, and foreign keys must reference an existing record in the opposite table.
 
+TODO explain what each part of the join statement is doing
+
+TODO explain `select from where a.id = b.id` and why you should avoid it
+
 ## How do I aggregate data?
 
 ```sql
@@ -137,6 +143,8 @@ group by trip.description
 order by total_trip_distance desc;
 ```
 
+TODO add a footnote explaining why this is an incorrect analysis, and a bonus question for how to do it properly with calendar dates
+
 ## Case statements
 
 ```sql
@@ -149,6 +157,8 @@ case
 end as shift_garage_disposition
 from shift;
 ```
+
+You may be curious how to do more flexible matching against text (what if the location just contained UMTS instead of being exactly equal to it, for example). We'll cover this in a later section.
 
 ## Session variables
 
