@@ -146,6 +146,8 @@ Then for the two 'words' that have the same first 'letter', you would sort them 
 
 The lesson in this example is that **this happened because the data type used was incorrect**. This caused the *definition* of the word 'sort' to refer to *an entirely different procedure*, which had the wrong outcome.
 
+Though there are many variants of this sort of mistake, the above shows the most common in our experience: numerical data inappropriately stored as text.
+
 ## Questions
 
 TBD
