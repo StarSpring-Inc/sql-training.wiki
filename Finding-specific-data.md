@@ -112,6 +112,7 @@ inner join shift on activity.shift_hastus_id = shift.hastus_id
 where shift.start_location = 'UMTS'
 order by activity.name;
 ```
+Note that primary and foreign keys place constraints on the database. Primary keys must be unique in the table, and foreign keys must reference an existing record in the opposite table.
 
 ## How do I aggregate data?
 
