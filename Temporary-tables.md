@@ -1,6 +1,6 @@
 ## What is a temporary table? What makes it different from other tables?
 
-
+TODO explain where temporary tables (usually) live and why it's important that they're different (for how long they persist, etc.)
 
 ## How do I put data into a temporary table?
 
