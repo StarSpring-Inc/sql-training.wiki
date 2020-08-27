@@ -45,6 +45,8 @@ Let's break down what the data in each row means. Note that what we're looking a
 + **Default** refers to the default value that will be used in this column if a value is not specified when creating a new row. This database doesn't happen to use any defaults. If you were working with a database that *did* use a default, it could be useful to know that any occurrences of that default value may be there because they were explicitly entered, or may be there just because they're the default. The database designer has decided that there is no need to be able to distinguish between these two cases.
 + **Extra** can convey various kinds of information, in this case that the `id` column will `auto_increment` its value. It's not too important to understand this unless you're inserting data into this table (which you aren't).
 
+Note that columns will not always be named intuitively. Some database administrators (or DBAs) believe in imposing a regular structure on column names, perhaps bounded by length, that results in inscrutable column names. Others are simply bad at naming things! In these cases, it may be appropriate to ask the DBA for a 'data dictionary', a document that will look much like this `describe` query, hopefully with some additional information illuminating the real-world side of the data.
+
 ## How do I see some examples of data in the table?
 
 Execute the statement
