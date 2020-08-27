@@ -19,6 +19,8 @@ where description like '%North%';
  * + Amherst, North Town
  * And these would all match.
  */
+```
+
 
 ## Common queries
 
